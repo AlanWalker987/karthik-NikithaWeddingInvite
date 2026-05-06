@@ -76,7 +76,7 @@ const EVENTS: EventItem[] = [
   {
     icon: "🪔",
     name: "Muhurtha",
-    date: "Wednesday, May 14, 2026 · 10:30 AM – 11:30 AM",
+    date: "Thursday, May 14, 2026 · 10:30 AM – 11:30 AM",
     venue: "Vaishnavi Convention Hall, Mysuru",
     desc: "A sacred and deeply beautiful ceremony where Nikhitha and Karthik take their seven vows under the blessings of elders, priests, and the morning sky.",
   },
